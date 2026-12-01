@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eee7f8;
+  font-family: Arial, sans-serif;
+  padding: 40px 15px;
+  color: #40334f;
+}
+
+.resume {
+  max-width: 1000px;
+  margin: auto;
+  background-color: white;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(80, 40, 120, 0.15);
+}
+
+.sidebar {
+  width: 35%;
+  background-color: #76539c;
+  color: white;
+  padding: 35px 25px;
+}
+
+.profile-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 4px solid #d9c5f3;
+  margin-bottom: 20px;
+}
+
+.sidebar h1 {
+  font-size: 27px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #e5d7f5;
+}
+
+.line {
+  height: 2px;
+  background-color: #cbb3e8;
+  margin: 25px 0;
+}
+
+.sidebar h2 {
+  font-size: 17px;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.sidebar p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 7px;
+}
+
+.content {
+  width: 65%;
+  padding: 40px 35px;
+}
+
+header {
+  background-color: #f2eafb;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.welcome {
+  color: #8964ad;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 38px;
+  color: #65438a;
+  margin-bottom: 10px;
+}
+
+header h3 {
+  font-size: 15px;
+  color: #78668c;
+  font-weight: normal;
+}
+
+.info {
+  margin-bottom: 25px;
+}
+
+.info h2 {
+  color: #76539c;
+  font-size: 19px;
+  border-bottom: 2px solid #d8c4ed;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.info p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #62566e;
+}
+
+.item {
+  margin-bottom: 18px;
+}
+
+.item h3 {
+  color: #51376e;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.item span {
+  color: #a17ac6;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.item p {
+  margin-top: 7px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  font-size: 14px;
+  color: #62566e;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  background-color: #f2eafb;
+  padding: 18px;
+  border-radius: 12px;
+  color: #76539c;
+  font-size: 13px;
+  line-height: 2;
+  margin-top: 20px;
+}
+
+.info h2:hover {
+  color: #a77bd1;
+  transition: 0.3s;
+}
+
+@media (max-width: 700px) {
+  .resume {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .content {
+    width: 100%;
+    padding: 25px;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+}
